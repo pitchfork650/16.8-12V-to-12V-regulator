@@ -1,5 +1,5 @@
 Quick Schematic and characteristic graph, layout guides and calcs: https://docs.google.com/document/d/1ynUOBwiTsqPUm5xRgbg9ax9Kx3bgOdk-YQ3fofPUGFY/edit?usp=sharing
-
+BOM: https://docs.google.com/spreadsheets/d/1ce_sfRHjHZ_GeiqaD3Rooj8OeKEvnhM03yxs7df7TSk/edit?usp=sharing
 
 TritonUAS 12 Volt Regulator Board, by Gavin Huang
 Application: 2 layer 10.5-18V to 12V regulator power supply board for Daniel's TritonUAS UAV gimbal system, powering three __GM3506__ gimbal motors.
@@ -26,18 +26,38 @@ refer to google doc linked above for quick schematic and characteristics images,
 
 
 Footprints (for values, look at BOM list):
-| reference | kicad footprint | Notes|
-| --- | --- | ---|
-|U1 | TPS55285VALR:CONV_TPS55285VALR | custom footprint from SnapEDA|
-|L1 | Inductor_SMD:L_Vishay_IHLP-2525 | built in vishay induct |
-|Cin1, Cout1 | Capacitor_SMD:CP_Elec_6.3x5.9 | panasonic c6 cans |
-| Cinx1, Coutx1 | Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder | 1210 MLCC's |
-| Rfbt1, Rfbb1, Rent1, RRenb1, Rmode1, Rcomp1, | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603 resistors |
-| Cinx2, Coutx2, Cvcc1, Cboot1, Cboot2, Ccomp1, Ccomp2 | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | 0.03 capacitors |
-| NT1 | NetTie:NetTie-2_SMD_Pad0.5mm | ties AGND and PGND at Cvcc1 |
-| Vin1, Vout1 | TestPoint:TestPoint_Pad_2.5x2.5mm | square 2.5mm SMD power wire solder pads |
-| GND1, GND2 | TestPoint:TestPoint_Pad_D2.5mm | circular 2.5mm SMD ground wire solder pads |
-| 12Vin1, 12Vout1, PGND1, PGND2, SW1, SW2 | TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm | THT oscilloscope probe pads (optional) |
+| Reference | Value | KiCad Footprint | Notes |
+| --- | --- | --- | --- |
+| U1 | TPS55285VALR | TPS55285VALR:CONV_TPS55285VALR | custom footprint from SnapEDA |
+| L1 | 8.2 uH | Inductor_SMD:L_Vishay_IHLP-2525 | built-in Vishay inductor |
+| Cin1 | 47 uF (25V) | Capacitor_SMD:CP_Elec_6.3x5.9 | Panasonic C6 can |
+| Cout1 | 120 uF (20V) | Capacitor_SMD:CP_Elec_6.3x5.9 | Panasonic C6 can |
+| Cinx1 | 4.7 uF (50V) | Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder | 1210 MLCC |
+| Coutx1 | 22 uF (25V) | Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder | 1210 MLCC (X7R) |
+| Rfbt1 | 102 kOhm | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603 resistor (1%) |
+| Rfbb1 | 2.46 kOhm | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603 resistor (0.1%) |
+| Rent1 | 90.9 kOhm | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603 resistor (1%, UVLO) |
+| RRenb1 | 10 kOhm | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603 resistor (1%, UVLO) |
+| Rmode1 | 24.9 kOhm | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603 resistor (1%, startup OE) |
+| Rcomp1 | 105 kOhm | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603 resistor (1%, loop comp) |
+| Cinx2 | 1 uF (25V) | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | 0603 capacitor |
+| Coutx2 | 1 uF (25V) | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | 0603 capacitor |
+| Cvcc1 | 4.7 uF (16V) | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | 0603 capacitor |
+| Cboot1 | 100 nF (25V) | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | 0603 capacitor |
+| Cboot2 | 100 nF (25V) | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | 0603 capacitor |
+| Ccomp1 | 4.7 nF (50V) | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | 0603 capacitor |
+| Ccomp2 | 13 pF (50V) | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | 0603 capacitor (C0G/NP0) |
+| NT1 | NetTie_2 (0 Ohm bridge) | NetTie:NetTie-2_SMD_Pad0.5mm | ties AGND and PGND at Cvcc1 |
+| Vin1 | N/A | TestPoint:TestPoint_Pad_2.5x2.5mm | square 2.5mm SMD power wire solder pad |
+| Vout1 | N/A | TestPoint:TestPoint_Pad_2.5x2.5mm | square 2.5mm SMD power wire solder pad |
+| GND1 | N/A | TestPoint:TestPoint_Pad_D2.5mm | circular 2.5mm SMD ground wire solder pad |
+| GND2 | N/A | TestPoint:TestPoint_Pad_D2.5mm | circular 2.5mm SMD ground wire solder pad |
+| 12Vin1 | N/A | TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm | THT oscilloscope probe pad (optional) |
+| 12Vout1 | N/A | TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm | THT oscilloscope probe pad (optional) |
+| PGND1 | N/A | TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm | THT oscilloscope probe pad (optional) |
+| PGND2 | N/A | TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm | THT oscilloscope probe pad (optional) |
+| SW1 | N/A | TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm | THT oscilloscope probe pad (optional) |
+| SW2 | N/A | TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm | THT oscilloscope probe pad (optional) |
 
 
 11/19/2026 
