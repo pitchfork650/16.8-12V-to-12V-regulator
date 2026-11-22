@@ -1,5 +1,4 @@
-Quick Schematic and characteristic graph, layout guides and calcs: https://docs.google.com/document/d/1ynUOBwiTsqPUm5xRgbg9ax9Kx3bgOdk-YQ3fofPUGFY/edit?usp=sharing
-BOM: https://docs.google.com/spreadsheets/d/1ce_sfRHjHZ_GeiqaD3Rooj8OeKEvnhM03yxs7df7TSk/edit?usp=sharing
+Quick Schematic and characteristic graph, layout guides and calcs: https://docs.google.com/document/d/1ynUOBwiTsqPUm5xRgbg9ax9Kx3bgOdk-YQ3fofPUGFY/edit?usp=sharing \BOM: https://docs.google.com/spreadsheets/d/1ce_sfRHjHZ_GeiqaD3Rooj8OeKEvnhM03yxs7df7TSk/edit?usp=sharing
 
 TritonUAS 12 Volt Regulator Board, by Gavin Huang
 Application: 2 layer 10.5-18V to 12V regulator power supply board for Daniel's TritonUAS UAV gimbal system, powering three __GM3506__ gimbal motors.
@@ -62,8 +61,9 @@ Footprints (for values, look at BOM list):
 
 11/19/2026 
 rev1
-- first schematic layout. used TI WEBENCH to generate a schematic with the following parameters: DC 10.5-18V input, outputting 12V with 3A nominal. operating temp 50C. Voltage lock-out 10.4V, FPWM mode of operation, 400KHZ switching frequency. chose TPS55285VALR out of three options: TPS 55285, TPS55288, TPS55289. Reason: 94.9% efficiency, small 326mm^2 footprint, relatively low BOM and lowest IC cost. 
-  - 288 had higher efficiency but costed almost double, had a much larger footprint, halved the switching frequency. 
+- first schematic layout. used TI WEBENCH to generate a schematic with the following parameters: DC 10.5-18V input, outputting 12V with 3A nominal. operating temp 50C. Voltage lock-out 10.4V, FPWM mode of operation, 400KHZ switching frequency. chose TPS55285VALR out of three options: TPS 55285, TPS55288, TPS55289. Reason: 94.9% efficiency, small 326mm^2 footprint, relatively low BOM and lowest IC cost, largest crossover frequency. 
+  - 288 had higher efficiency but costed 50% more, had a much larger footprint and larger BOM, halved the switching frequency. 2.7V to 36V input, with 16A max current, which we don't need
+  - 289 DOUBLE the cost. 95.1% efficiency, smaller BOM (by one component)
 
 - WEBENCH initially gave 0201 0401 and 0805 SMD resistors. these were consolidated into 0603 hand soldering footprints, reducing BOM to just 3 package footprints: thirteen 0603, two 1210, two 6.3x5.9 SMD cans. didn't want to condense Cinx1, Coutx1, Cin1, and Cout1 into 0603 since compressing them would cause a massive effective capacitance loss
 - connectors are generic jst ph connectors
@@ -90,5 +90,8 @@ rev3
     - __solution__: move mode resistor all the way to the right of the board, where the AGND is. Mode traces would route all the way around L1, which is fine (doesn't mess up the signal reference, and TPS55285 only samples MODE only ONCE during startup before L1 is charged or switching begins)
 - Never implemented the correct resistor values as indicated in google docs. UVLO values were 900k/100k instead of 90k/10k. schematic now read 90.9k/10k to account for 1% tolerance typical in SMD resistors
 - Misread WEBENCH's specifications for Coutx1: supposed to be 2x 10uF instead of 1x 10uF. have since changed it to 1x22uF
+- Sent to Oliver (President, Electrical Lead) and awaiting design review! 
+
+
 
 
