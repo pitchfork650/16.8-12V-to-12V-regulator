@@ -624,7 +624,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "12VREG gerbers/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
