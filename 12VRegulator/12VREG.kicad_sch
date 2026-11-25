@@ -1879,6 +1879,37 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "TritonUAS \n12V Buck-Boost Regulator V4\nGavin Huang"
+		(exclude_from_sim no)
+		(at 13.97 91.186 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bb395e10-ba2e-435e-9578-5148020e5d94")
+	)
+	(text_box ""
+		(exclude_from_sim no)
+		(at 12.7 12.7 0)
+		(size 177.8 82.55)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "109f5216-fadb-4dba-9ddf-acfee0a0f86c")
+	)
 	(junction
 		(at 62.23 21.59)
 		(diameter 0)
@@ -3073,7 +3104,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "125f4274-0fdc-4330-8e02-36c39a5c6276")
-		(property "Reference" "Cvcc1"
+		(property "Reference" "C4"
 			(at 77.47 49.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3117,7 +3148,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "Unpolarized capacitor, Cvcc1"
 			(at 73.66 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -3137,7 +3168,7 @@
 		(instances
 			(project "12VREG"
 				(path "/f32a2dd0-a6bc-4fd5-8863-09b7fdc72898"
-					(reference "Cvcc1")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -3232,7 +3263,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1bd1b323-d8a0-4d62-9bec-1c0187affe77")
-		(property "Reference" "Cout1"
+		(property "Reference" "C5"
 			(at 106.426 74.676 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3276,7 +3307,7 @@
 				)
 			)
 		)
-		(property "Description" "Polarized capacitor, US symbol"
+		(property "Description" "Polarized capacitor, US symbol, Cout1"
 			(at 105.41 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -3296,7 +3327,7 @@
 		(instances
 			(project "12VREG"
 				(path "/f32a2dd0-a6bc-4fd5-8863-09b7fdc72898"
-					(reference "Cout1")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -3469,7 +3500,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "29d33cc9-2b72-4086-9520-cc134148bb4d")
-		(property "Reference" "Coutx2"
+		(property "Reference" "C7"
 			(at 129.032 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3513,7 +3544,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "Unpolarized capacitor, Coutx2"
 			(at 128.27 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -3533,7 +3564,7 @@
 		(instances
 			(project "12VREG"
 				(path "/f32a2dd0-a6bc-4fd5-8863-09b7fdc72898"
-					(reference "Coutx2")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -3551,7 +3582,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2f28c4de-2c6f-4fbb-a987-1eff47ccd248")
-		(property "Reference" "Cboot2"
+		(property "Reference" "C9"
 			(at 179.07 44.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3595,7 +3626,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "Unpolarized capacitor, Cboot2"
 			(at 175.26 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -3615,7 +3646,7 @@
 		(instances
 			(project "12VREG"
 				(path "/f32a2dd0-a6bc-4fd5-8863-09b7fdc72898"
-					(reference "Cboot2")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -3710,7 +3741,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "380d50f2-e06f-41b1-bb14-4be77d9d2231")
-		(property "Reference" "Rmode1"
+		(property "Reference" "R3"
 			(at 99.06 46.736 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3732,7 +3763,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 106.172 48.26 90)
 			(hide yes)
 			(show_name no)
@@ -3754,7 +3785,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistor, Rmode1"
 			(at 107.95 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -3774,7 +3805,7 @@
 		(instances
 			(project "12VREG"
 				(path "/f32a2dd0-a6bc-4fd5-8863-09b7fdc72898"
-					(reference "Rmode1")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -3813,7 +3844,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 133.35 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -3870,7 +3901,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4f40f9eb-b380-4cf0-aeb0-f484bb5a4ca3")
-		(property "Reference" "Cinx1"
+		(property "Reference" "C2"
 			(at 53.34 29.2099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3914,7 +3945,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "Unpolarized capacitor, Cinx1"
 			(at 49.53 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -3934,7 +3965,7 @@
 		(instances
 			(project "12VREG"
 				(path "/f32a2dd0-a6bc-4fd5-8863-09b7fdc72898"
-					(reference "Cinx1")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -3952,7 +3983,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5258bff2-83ef-460f-8813-b5796e306862")
-		(property "Reference" "Cin1"
+		(property "Reference" "C3"
 			(at 66.04 28.5749 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3996,7 +4027,7 @@
 				)
 			)
 		)
-		(property "Description" "Polarized capacitor, US symbol"
+		(property "Description" "Polarized capacitor, US symbol, Cin1"
 			(at 62.23 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -4016,7 +4047,7 @@
 		(instances
 			(project "12VREG"
 				(path "/f32a2dd0-a6bc-4fd5-8863-09b7fdc72898"
-					(reference "Cin1")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -4034,7 +4065,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "541c77c5-155f-4e99-8029-473b7810906a")
-		(property "Reference" "Cboot1"
+		(property "Reference" "C8"
 			(at 179.07 24.1299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4078,7 +4109,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "Unpolarized capacitor, Cboot1"
 			(at 175.26 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -4098,7 +4129,7 @@
 		(instances
 			(project "12VREG"
 				(path "/f32a2dd0-a6bc-4fd5-8863-09b7fdc72898"
-					(reference "Cboot1")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -4270,7 +4301,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "688065aa-8d38-4238-9f69-20921210761d")
-		(property "Reference" "Rcomp1"
+		(property "Reference" "R6"
 			(at 181.61 59.6899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4292,7 +4323,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 177.292 60.96 90)
 			(hide yes)
 			(show_name no)
@@ -4314,7 +4345,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistor, Rcomp1"
 			(at 179.07 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -4334,7 +4365,7 @@
 		(instances
 			(project "12VREG"
 				(path "/f32a2dd0-a6bc-4fd5-8863-09b7fdc72898"
-					(reference "Rcomp1")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -4452,7 +4483,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 175.26 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -4743,7 +4774,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "871b7829-8cef-42ec-8142-2e9d01db75bc")
-		(property "Reference" "Rfbb1"
+		(property "Reference" "R5"
 			(at 96.52 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4765,7 +4796,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 92.202 81.28 90)
 			(hide yes)
 			(show_name no)
@@ -4787,7 +4818,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistor, Rfbb1"
 			(at 93.98 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -4807,7 +4838,7 @@
 		(instances
 			(project "12VREG"
 				(path "/f32a2dd0-a6bc-4fd5-8863-09b7fdc72898"
-					(reference "Rfbb1")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -5342,7 +5373,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9c149e4d-ba9d-49f1-b702-3f4d650bbe37")
-		(property "Reference" "Rent1"
+		(property "Reference" "R1"
 			(at 76.2 24.1299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5364,7 +5395,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 71.882 25.4 90)
 			(hide yes)
 			(show_name no)
@@ -5386,7 +5417,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistor, rent1"
 			(at 73.66 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -5406,7 +5437,7 @@
 		(instances
 			(project "12VREG"
 				(path "/f32a2dd0-a6bc-4fd5-8863-09b7fdc72898"
-					(reference "Rent1")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -5424,7 +5455,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9c71c67c-d455-4efd-bc1e-6d8142079e2e")
-		(property "Reference" "Cinx2"
+		(property "Reference" "C1"
 			(at 40.64 29.2099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5468,7 +5499,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "Unpolarized capacitor, Cinx2"
 			(at 36.83 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -5488,7 +5519,7 @@
 		(instances
 			(project "12VREG"
 				(path "/f32a2dd0-a6bc-4fd5-8863-09b7fdc72898"
-					(reference "Cinx2")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -5528,7 +5559,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 175.26 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -5738,7 +5769,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b9822987-9a38-41a3-af8c-9c4a0c62e7e7")
-		(property "Reference" "RRenb1"
+		(property "Reference" "R2"
 			(at 76.2 34.2899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5760,7 +5791,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 71.882 35.56 90)
 			(hide yes)
 			(show_name no)
@@ -5782,7 +5813,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistor, Rrenb1"
 			(at 73.66 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -5802,7 +5833,7 @@
 		(instances
 			(project "12VREG"
 				(path "/f32a2dd0-a6bc-4fd5-8863-09b7fdc72898"
-					(reference "RRenb1")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -5819,7 +5850,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cd53b3e2-7a1c-4222-9b56-a9e66dc5a3bc")
-		(property "Reference" "Coutx1"
+		(property "Reference" "C6"
 			(at 117.856 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5863,7 +5894,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "Unpolarized capacitor, Coutx1"
 			(at 116.84 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -5883,7 +5914,7 @@
 		(instances
 			(project "12VREG"
 				(path "/f32a2dd0-a6bc-4fd5-8863-09b7fdc72898"
-					(reference "Coutx1")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -6139,7 +6170,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d668ec8e-a1b2-414a-8f35-379d30cc4a7e")
-		(property "Reference" "Ccomp1"
+		(property "Reference" "C10"
 			(at 182.88 69.8499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6183,7 +6214,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "Unpolarized capacitor, Ccomp1"
 			(at 179.07 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -6203,7 +6234,7 @@
 		(instances
 			(project "12VREG"
 				(path "/f32a2dd0-a6bc-4fd5-8863-09b7fdc72898"
-					(reference "Ccomp1")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -6243,7 +6274,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 41.91 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -6300,7 +6331,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ec02f3f9-332c-46a7-985d-29be72918823")
-		(property "Reference" "Rfbt1"
+		(property "Reference" "R4"
 			(at 96.52 69.8499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6322,7 +6353,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 95.758 71.12 90)
 			(hide yes)
 			(show_name no)
@@ -6344,7 +6375,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "Resistor, Rfbb1"
 			(at 93.98 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -6364,7 +6395,7 @@
 		(instances
 			(project "12VREG"
 				(path "/f32a2dd0-a6bc-4fd5-8863-09b7fdc72898"
-					(reference "Rfbt1")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -6381,7 +6412,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ecb4eede-f836-4d6e-b12d-f164a1b87357")
-		(property "Reference" "Ccomp2"
+		(property "Reference" "C11"
 			(at 159.766 60.198 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6425,7 +6456,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "Unpolarized capacitor, Ccomp2"
 			(at 170.18 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -6445,7 +6476,7 @@
 		(instances
 			(project "12VREG"
 				(path "/f32a2dd0-a6bc-4fd5-8863-09b7fdc72898"
-					(reference "Ccomp2")
+					(reference "C11")
 					(unit 1)
 				)
 			)
