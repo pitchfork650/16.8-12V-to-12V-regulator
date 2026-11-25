@@ -29,23 +29,23 @@ Footprints (for values, look at BOM list):
 | --- | --- | --- | --- |
 | U1 | TPS55285VALR | TPS55285VALR:CONV_TPS55285VALR | custom footprint from SnapEDA |
 | L1 | 8.2 uH | Inductor_SMD:L_Vishay_IHLP-2525 | built-in Vishay inductor |
-| Cin1 | 47 uF (25V) | Capacitor_SMD:CP_Elec_6.3x5.9 | Panasonic C6 can |
-| Cout1 | 120 uF (20V) | Capacitor_SMD:CP_Elec_6.3x5.9 | Panasonic C6 can |
-| Cinx1 | 4.7 uF (50V) | Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder | 1210 MLCC |
-| Coutx1 | 22 uF (25V) | Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder | 1210 MLCC (X7R) |
-| Rfbt1 | 102 kOhm | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603 resistor (1%) |
-| Rfbb1 | 2.46 kOhm | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603 resistor (0.1%) |
-| Rent1 | 90.9 kOhm | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603 resistor (1%, UVLO) |
-| RRenb1 | 10 kOhm | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603 resistor (1%, UVLO) |
-| Rmode1 | 24.9 kOhm | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603 resistor (1%, startup OE) |
-| Rcomp1 | 105 kOhm | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603 resistor (1%, loop comp) |
-| Cinx2 | 1 uF (25V) | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | 0603 capacitor |
-| Coutx2 | 1 uF (25V) | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | 0603 capacitor |
-| Cvcc1 | 4.7 uF (16V) | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | 0603 capacitor |
-| Cboot1 | 100 nF (25V) | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | 0603 capacitor |
-| Cboot2 | 100 nF (25V) | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | 0603 capacitor |
-| Ccomp1 | 4.7 nF (50V) | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | 0603 capacitor |
-| Ccomp2 | 13 pF (50V) | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | 0603 capacitor (C0G/NP0) |
+| Cin1 (C3)| 47 uF (25V) | Capacitor_SMD:CP_Elec_6.3x5.9 | Panasonic C6 can |
+| Cout1 (C5)| 120 uF (20V) | Capacitor_SMD:CP_Elec_6.3x5.9 | Panasonic C6 can |
+| Cinx1 (C2)| 4.7 uF (50V) | Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder | 1210 MLCC |
+| Coutx1 (C6)| 22 uF (25V) | Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder | 1210 MLCC (X7R) |
+| Rfbt1 (R4)| 102 kOhm | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603 resistor (1%) |
+| Rfbb1 (R5)| 2.46 kOhm | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603 resistor (0.1%) |
+| Rent1 (R1)| 90.9 kOhm | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603 resistor (1%, UVLO) |
+| RRenb1 (R2)| 10 kOhm | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603 resistor (1%, UVLO) |
+| Rmode1 (R3)| 24.9 kOhm | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603 resistor (1%, startup OE) |
+| Rcomp1 (R6)| 105 kOhm | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603 resistor (1%, loop comp) |
+| Cinx2 (C1)| 1 uF (25V) | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | 0603 capacitor |
+| Coutx2 (C7)| 1 uF (25V) | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | 0603 capacitor |
+| Cvcc1 (C4)| 4.7 uF (16V) | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | 0603 capacitor |
+| Cboot1 (C8)| 100 nF (25V) | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | 0603 capacitor |
+| Cboot2 (C9)| 100 nF (25V) | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | 0603 capacitor |
+| Ccomp1 (C10)| 4.7 nF (50V) | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | 0603 capacitor |
+| Ccomp2 (C11)| 13 pF (50V) | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | 0603 capacitor (C0G/NP0) |
 | NT1 | NetTie_2 (0 Ohm bridge) | NetTie:NetTie-2_SMD_Pad0.5mm | ties AGND and PGND at Cvcc1 |
 | Vin1 | N/A | TestPoint:TestPoint_Pad_2.5x2.5mm | square 2.5mm SMD power wire solder pad |
 | Vout1 | N/A | TestPoint:TestPoint_Pad_2.5x2.5mm | square 2.5mm SMD power wire solder pad |
@@ -104,4 +104,6 @@ rev4
   - add a bunch more vias, make them big too (ground oscilloscope probe works like a via)
 - routed Cvcc1's gnd to a via, instead of a long trace
 - switched SW1 and SW2 oscilloscope test points to TestPoint:TestPoint_Pad_D1.0mm pads instead of THT, so it doesn't disrupt the back ground fill, same with 12Vin and 12Vout
+- Resistor and Cap references have now been simplified to R1,R2,...Rn, and C1,C2,...Cn.
+- 
 - Gerber files have been generated, BOM updated.
