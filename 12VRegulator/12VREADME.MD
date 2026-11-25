@@ -51,12 +51,12 @@ Footprints (for values, look at BOM list):
 | Vout1 | N/A | TestPoint:TestPoint_Pad_2.5x2.5mm | square 2.5mm SMD power wire solder pad |
 | GND1 | N/A | TestPoint:TestPoint_Pad_D2.5mm | circular 2.5mm SMD ground wire solder pad |
 | GND2 | N/A | TestPoint:TestPoint_Pad_D2.5mm | circular 2.5mm SMD ground wire solder pad |
-| 12Vin1 | N/A | TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm | THT oscilloscope probe pad (optional) |
-| 12Vout1 | N/A | TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm | THT oscilloscope probe pad (optional) |
+| 12Vin1 | N/A | TestPoint:TestPoint_Pad_D1.0mm | THT oscilloscope probe pad (optional) |
+| 12Vout1 | N/A | TestPoint:TestPoint_Pad_D1.0mm | THT oscilloscope probe pad (optional) |
 | PGND1 | N/A | TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm | THT oscilloscope probe pad (optional) |
 | PGND2 | N/A | TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm | THT oscilloscope probe pad (optional) |
-| SW1 | N/A | TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm | THT oscilloscope probe pad (optional) |
-| SW2 | N/A | TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm | THT oscilloscope probe pad (optional) |
+| SW1 | N/A | TestPoint:TestPoint_Pad_D1.0mm | THT oscilloscope probe pad (optional) |
+| SW2 | N/A | TestPoint:TestPoint_Pad_D1.0mm | THT oscilloscope probe pad (optional) |
 
 
 11/19/2026 
@@ -94,4 +94,14 @@ rev3
 
 
 
-
+11/24/2026
+rev4
+- Passed President's review. notes:
+  - make sure inductor is the right value, same with caps
+  - why is agnd and gnd unable to be tied together nominally?
+    - Gemini says that by making it all one big ground plane, the internal reference relative to AGND will get noisy, and the FB pin might get fooled. IC might think 12V isn't stable when it actually is. compensation elements might get noisy. So a single star point reference works the best
+  - move mode resistor so that the agnd trace and mode traces are shorter
+  - add a bunch more vias, make them big too (ground oscilloscope probe works like a via)
+- routed Cvcc1's gnd to a via, instead of a long trace
+- switched SW1 and SW2 oscilloscope test points to TestPoint:TestPoint_Pad_D1.0mm pads instead of THT, so it doesn't disrupt the back ground fill, same with 12Vin and 12Vout
+- Gerber files have been generated, BOM updated.
